@@ -34,7 +34,7 @@ a {
 }
 
 /* navbar css starts here */
-.navbar-brand {
+.myNavbar .navbar-brand {
     font-weight: 700;
     font-size: 30px;
     color: var(--sectionHeader);
@@ -182,7 +182,7 @@ a {
     margin-top: 15px;
 }
 
-.home_page_get_in_touch_btn {
+#heroSection .home_page_get_in_touch_btn {
     margin-right: 15px;
     background-color: var(--sectionHeader);
     border: 1px solid var(--sectionHeader);
@@ -193,7 +193,7 @@ a {
     font-weight: 500;
 }
 
-.home_page_get_in_touch_btn:hover {
+#heroSection .home_page_get_in_touch_btn:hover {
     box-shadow: 1px 7px 10px #a5a7ad;
     background-color: var(--sectionHeader);
     border: 1px solid var(--sectionHeader);
@@ -479,7 +479,7 @@ a {
 }
 
 @media (max-width: 575.98px) {
-    .navbar-brand {
+    .myNavbar .navbar-brand {
         font-size: 22px;
     }
 
