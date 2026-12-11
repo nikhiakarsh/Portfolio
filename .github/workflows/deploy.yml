@@ -21,7 +21,7 @@ jobs:
       pages: write
       id-token: write
     environment:
-      name: github-pages
+      name: portfolio-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Check out repository
