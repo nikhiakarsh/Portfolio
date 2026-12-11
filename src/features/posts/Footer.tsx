@@ -28,7 +28,7 @@ function Footer() {
                                     <FaLinkedinIn />
                                 </div>
                                 <div className="footer_icon_text">
-                                    <p>www.linkedinlinkhere.com</p>
+                                    <a href='https://www.linkedin.com/in/akarsh-bendigeri-9a7615130' target='_blank'>Linked Profile</a>
                                 </div>
                             </div>
                         </div>

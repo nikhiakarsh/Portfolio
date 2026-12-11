@@ -1,27 +1,17 @@
-# vite-template-redux
+# Akarsh Bendigeri — Portfolio
 
-Uses [Vite](https://vitejs.dev/), [Vitest](https://vitest.dev/), and [React Testing Library](https://github.com/testing-library/react-testing-library) to create a modern [React](https://react.dev/) app compatible with [Create React App](https://create-react-app.dev/)
+A personal portfolio built with React, TypeScript, and Vite.
+
+## Live site
+
+https://nikhiakarsh.github.io/Portfolio/
+
+Every push to `main` builds and deploys the site to GitHub Pages through the
+workflow in `.github/workflows/deploy.yml`.
+
+## Local development
 
 ```sh
-npx tiged reduxjs/redux-templates/packages/vite-template-redux my-app
+npm ci
+npm run dev
 ```
-
-## Goals
-
-- Easy migration from Create React App or Vite
-- As beginner friendly as Create React App
-- Optimized performance compared to Create React App
-- Customizable without ejecting
-
-## Scripts
-
-- `dev`/`start` - start dev server and open browser
-- `build` - build for production
-- `preview` - locally preview production build
-- `test` - launch test runner
-
-## Inspiration
-
-- [Create React App](https://github.com/facebook/create-react-app/tree/main/packages/cra-template)
-- [Vite](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react)
-- [Vitest](https://github.com/vitest-dev/vitest/tree/main/examples/react-testing-lib)
